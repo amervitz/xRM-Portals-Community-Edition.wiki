@@ -1,0 +1,1 @@
+[Dynamics CRM Tip Of The Day](https://crmtipoftheday.com/) - [Tip #962: Microsoft Portals Source Code Is Available](https://crmtipoftheday.com/962/microsoft-portals-source-code-is-available/)
