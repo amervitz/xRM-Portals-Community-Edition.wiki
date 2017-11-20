@@ -1,1 +1,1 @@
-Welcome to the xRM-Portals-Community-Edition wiki!
+This wiki contains supplemental information to the file `Self-hosted_Installation_Guide_for_Portals.pdf` available for download on the [Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=55789).
