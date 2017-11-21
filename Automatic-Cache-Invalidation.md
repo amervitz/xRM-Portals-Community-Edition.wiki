@@ -1,3 +1,5 @@
 Automatic cache invalidation is performed by a plugin named `WebNotificationPlugin` located in the `WebNotification` solution. `Self-hosted_Installation_Guide_for_Portals.pdf` is missing information on fully configuring the automatic invalidation process. In addition to creating a `Web Notification URL` record, there is a configuration needed for specifying the entities which will trigger the `WebNotificationPlugin` that sends the invalidation requests from the CRM to the Portal. This is done by opening the `WebNotification` solution, selecting the entities which the plugin will be registered on, moving them to the `Send Notifications` column, and clicking `Save and Publish`. This will register a plugin step on each of the selected entities.
 
 ![image](https://user-images.githubusercontent.com/10599498/33027430-af1277c8-cdd8-11e7-80df-4e36052d1289.png)
+
+If the configuration screen is completely blank with no messaging or user interface present, use a different or newer web browser.
