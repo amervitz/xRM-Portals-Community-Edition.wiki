@@ -1,7 +1,6 @@
 On older operating systems TLS 1.2/1.1 is not enabled by default as listed here: [Protocols in TLS/SSL](https://msdn.microsoft.com/library/windows/desktop/mt808159.aspx)
 
-To enable TLS 1.2 and 1.1 on older operating systems (if it is supported by the older operating system) create a registry file.
-Copying, pasting and saving the following contents to the file.
+To enable TLS 1.2 and 1.1 on older operating systems (if it is supported by the older operating system), create a registry file - copy and paste the following contents to a file and save it with a .reg extension.
 ```ini
 Windows Registry Editor Version 5.00
 
