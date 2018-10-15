@@ -7,8 +7,8 @@ If the configuration screen is completely blank with no messaging or user interf
 
 ## Overall Steps to Enable Automatic Cache Invalidation
 This is documented in a couple of locations but here's a single list of steps which should get this working for you:
-1. Make sure that the CacheInvalidation.axd handler is specified in the `<handlers>` section of web.config - it should be there by default in the code download.
-2. Make sure you have a Web Notification URL entity record in CRM with the full URL to the AXD web handler on the web server, for example http://myserver/myportal/CacheInvalidation.axd. 
+1. Make sure that the WebNotification.axd handler is specified in the `<handlers>` section of web.config - it should be there by default in the code download.
+2. Make sure you have a Web Notification URL entity record in CRM with the full URL to the AXD web handler on the web server, for example http://myportal.com/WebNotification.axd. 
 3. Test the web notification URL in your browser - it should come back with a response of "OK". While not a complete verification that CRM will be able to get there, this is a start.
 4. Open the solution named "Dynamics 365 Portals - Web Notification" in CRM. It should open on the solution configuration page which has two lists of entities. 
 5. If there are any entities already in the list on the right hand side and you just changed the Web Notification URL, the invalidation will not work properly as these entities will have plugin steps registered with the old URL. Move these items back to the left and click the Save and Publish button.
